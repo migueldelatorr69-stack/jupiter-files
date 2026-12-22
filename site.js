@@ -1,4 +1,4 @@
-// Put the link to the game's zip file between the quotes when it is online.
+// The newest version of the game. The link stays the same when a new version goes up.
 const DOWNLOAD_LINK = "https://github.com/migueldelatorr69-stack/jupiter-files/releases/latest/download/The-Jupiter-Files.zip";
 
 const PICS = [
@@ -24,7 +24,7 @@ film.addEventListener("close", () => fv.pause());
 
 document.querySelectorAll("[data-download]").forEach((a) => {
   if (DOWNLOAD_LINK) { a.href = DOWNLOAD_LINK; return; }
-  a.querySelector("span").textContent = "Download coming soon"; $("[data-soon]").hidden = false;
+  a.querySelector("span").textContent = "Download coming soon";
 });
 
 const links = [...document.querySelectorAll(".bar nav a")];

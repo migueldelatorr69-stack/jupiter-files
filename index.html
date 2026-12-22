@@ -9,7 +9,7 @@
 <meta property="og:description" content="Co-op space horror for 1 to 5 players, by Nova Studios.">
 <meta property="og:image" content="img/share.jpg">
 <link rel="icon" href="favicon.ico">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the game</a>
@@ -33,12 +33,12 @@
     <p class="tag">Explore. Survive. Escape.</p>
     <p class="lead">A co-op horror game set on Jupiter. Fix the station by day, stay quiet by night, and last seven days with your friends.</p>
     <div class="acts">
-      <a class="btn go" data-download href="#play">
+      <a class="btn go" data-download href="https://github.com/migueldelatorr69-stack/jupiter-files/releases/latest/download/The-Jupiter-Files.zip">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.500-4.500M12 14l4.500-4.500M4 17v3h16v-3"/></svg><span>Download game</span></a>
       <button class="btn line" type="button" data-trailer>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12-7.500z" class="fill"/></svg><span>Watch trailer</span></button>
     </div>
-    <p class="soon" data-soon hidden>The download is almost ready. Watch the trailer while you wait.</p>
+    <p class="size">Free. 1.1 GB zip for Windows 10 and 11. <a href="#play">How to start it</a></p>
     <ul class="facts">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-4 2.800-6 6.500-6s6.500 2 6.500 6M16 5a3.300 3.300 0 0 1 0 6.300M18 14.300c2.300.7 3.500 2.700 3.500 5.700"/></svg>1 to 5 players</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M3 5.500 10.500 4.400v7.100H3zM11.500 4.300 21 3v8.500h-9.500zM3 12.500h7.500v7.100L3 18.500zM11.500 12.500H21V21l-9.500-1.300z"/></svg>Windows only</li>
@@ -87,11 +87,12 @@
 <section class="wide" id="play">
   <h2>Play with your friends</h2>
   <ol class="steps">
-    <li><b>Download and unzip</b><span>Put the folder anywhere you like and open <kbd>The Jupiter Files</kbd>.</span></li>
+    <li><b>Download and unzip</b><span>Right-click the zip and press Extract All. Then open <kbd>The Jupiter Files</kbd> in the new folder.</span></li>
     <li><b>Open Steam first</b><span>Everybody needs the free Steam app open and signed in. It connects you over the internet.</span></li>
     <li><b>One player hosts</b><span>Press Host in the menu. You get a join code.</span></li>
     <li><b>Send the code</b><span>Friends press Join friends and type it in. Everybody picks an astronaut and presses Ready, then the host starts the mission.</span></li>
   </ol>
+  <div class="acts"><a class="btn go" data-download href="https://github.com/migueldelatorr69-stack/jupiter-files/releases/latest/download/The-Jupiter-Files.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.500-4.500M12 14l4.500-4.500M4 17v3h16v-3"/></svg><span>Download game</span></a></div>
   <div class="two">
     <div class="box"><h3>Controls</h3>
       <table><tbody>
@@ -121,6 +122,7 @@
   <details><summary>My friend can't join with my code</summary><p>Check that you both have Steam open and signed in, and that you both downloaded the same version. Then host again and send the new code.</p></details>
   <details><summary>Why does Steam say I'm playing Spacewar?</summary><p>That is Steam's free test name. We use it until the game has its own Steam page. It is normal.</p></details>
   <details><summary>Nobody can hear me</summary><p>The bottom left of the screen should say MIC ON. If it doesn't, press V. Voice gets quieter the farther away you are, so stand near your friend. Also check that Windows lets the game use your microphone.</p></details>
+  <details><summary>It says a file is missing, or it won't start</summary><p>Take the whole folder out of the zip first with Extract All, and keep all the files together. If it still won't start, open Engine, Extras, Redist, en-us in that folder and run the file there. Then try the game again.</p></details>
   <details><summary>The game runs slowly</summary><p>Close other big programs first, the game needs a lot of memory. Then turn on fullscreen in Settings.</p></details>
   <details><summary>Windows shows a blue warning when I open it</summary><p>Windows shows that for new games from small studios. If you downloaded it from this page, click More info to see the choices.</p></details>
   <details><summary>Can I play alone?</summary><p>Yes. Press Host, then start the mission without waiting for anybody.</p></details>
@@ -134,6 +136,6 @@
 
 <dialog id="view"><button type="button" class="close" aria-label="Close">×</button><img alt=""><p></p></dialog>
 <dialog id="film"><button type="button" class="close" aria-label="Close">×</button><video controls playsinline preload="none" src="video/trailer.mp4"></video></dialog>
-<script src="site.js"></script>
+<script src="site.js?v=3"></script>
 </body>
 </html>
