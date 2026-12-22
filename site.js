@@ -1,5 +1,5 @@
 // Put the link to the game's zip file between the quotes when it is online.
-const DOWNLOAD_LINK = "";
+const DOWNLOAD_LINK = "https://github.com/migueldelatorr69-stack/jupiter-files/releases/latest/download/The-Jupiter-Files.zip";
 
 const PICS = [
   ["station", "Jupiter Station, 2011"], ["car", "The space car"], ["inside", "It got inside"], ["chase", "Drive for your life"],
